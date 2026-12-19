@@ -1,0 +1,119 @@
+{
+  "dataset": "Chargeable weight factors",
+  "version": "1.0.0",
+  "retrieved": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "credit": "Logistics reference data by Qorenthera (https://qorenthera.com), CC BY 4.0",
+  "sources": [
+    {
+      "name": "DHL Global Forwarding: calculating chargeable weights (air 1:6, ocean 1:1, rail 1:3)",
+      "url": "https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/calculating-chargeable-weights.html",
+      "read": "2026-12-04"
+    },
+    {
+      "name": "DHL Global Forwarding: the cost drivers of LCL rates (weight or measurement)",
+      "url": "https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/the-cost-drivers-of-lcl-rates.html",
+      "read": "2026-12-04"
+    },
+    {
+      "name": "ASEAN air freight course, chapter 5: calculation of air freight (IATA TACT Rules 3.4 and 3.9.4)",
+      "url": "https://asean.org/wp-content/uploads/2023/02/Air-Freight-C5.-Calculation-of-Air-Freight-PPT-Trainer-V2.pdf",
+      "read": "2026-12-04"
+    },
+    {
+      "name": "DHL Express: volumetric weight (divisor 5,000 for cm and kg, 139 for inches and pounds)",
+      "url": "https://dct.dhl.com/help",
+      "read": "2026-12-04"
+    }
+  ],
+  "notes": [
+    "Freight is charged on the actual weight or the weight worked out from the volume, whichever is higher.",
+    "Road groupage has no single factor: each carrier sets its own."
+  ],
+  "fields": {
+    "mode": "Transport mode",
+    "basis": "Which convention",
+    "ratio": "Weight-to-volume ratio as forwarders write it (1:6 = 1 kg per 6 cubic decimetres)",
+    "cm3_per_kg": "Volume divisor: cubic centimetres counted as 1 kg",
+    "in3_per_lb": "Volume divisor in cubic inches per pound (imperial)",
+    "kg_per_m3": "Kilograms counted for each cubic metre",
+    "applied_to": "Worked out for the whole shipment or for each package",
+    "rounding": "How sides and weights are rounded",
+    "note": "Good to know",
+    "source_urls": "Sources, separated by | in the CSV"
+  },
+  "records": [
+    {
+      "mode": "air",
+      "basis": "IATA",
+      "ratio": "1:6",
+      "cm3_per_kg": 6000,
+      "in3_per_lb": null,
+      "kg_per_m3": 166.67,
+      "applied_to": "shipment",
+      "rounding": "Sides to the nearest cm; actual and volume weight each rounded up to the next 0.5 kg; the higher is charged.",
+      "note": "Air rates fall at weight breaks, so a higher break can make a heavier chargeable weight cheaper.",
+      "source_urls": [
+        "https://asean.org/wp-content/uploads/2023/02/Air-Freight-C5.-Calculation-of-Air-Freight-PPT-Trainer-V2.pdf",
+        "https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/calculating-chargeable-weights.html"
+      ]
+    },
+    {
+      "mode": "express courier",
+      "basis": "metric",
+      "ratio": "1:5",
+      "cm3_per_kg": 5000,
+      "in3_per_lb": null,
+      "kg_per_m3": 200,
+      "applied_to": "package",
+      "rounding": "Set by each carrier.",
+      "note": "Each package is weighed and measured on its own.",
+      "source_urls": [
+        "https://dct.dhl.com/help"
+      ]
+    },
+    {
+      "mode": "express courier",
+      "basis": "imperial",
+      "ratio": "",
+      "cm3_per_kg": null,
+      "in3_per_lb": 139,
+      "kg_per_m3": 199.14,
+      "applied_to": "package",
+      "rounding": "Set by each carrier.",
+      "note": "For sides in inches and weights in pounds.",
+      "source_urls": [
+        "https://dct.dhl.com/help"
+      ]
+    },
+    {
+      "mode": "sea LCL",
+      "basis": "weight or measurement (W/M)",
+      "ratio": "1:1",
+      "cm3_per_kg": 1000,
+      "in3_per_lb": null,
+      "kg_per_m3": 1000,
+      "applied_to": "shipment",
+      "rounding": "Each forwarder sets its own minimum and rounding.",
+      "note": "1 cubic metre counts as 1 tonne; the greater of the two is charged.",
+      "source_urls": [
+        "https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/calculating-chargeable-weights.html",
+        "https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/the-cost-drivers-of-lcl-rates.html"
+      ]
+    },
+    {
+      "mode": "rail",
+      "basis": "groupage",
+      "ratio": "1:3",
+      "cm3_per_kg": 3000,
+      "in3_per_lb": null,
+      "kg_per_m3": 333.33,
+      "applied_to": "shipment",
+      "rounding": "Set by each forwarder.",
+      "note": "",
+      "source_urls": [
+        "https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/calculating-chargeable-weights.html"
+      ]
+    }
+  ]
+}

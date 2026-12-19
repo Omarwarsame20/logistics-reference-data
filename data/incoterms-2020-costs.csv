@@ -1,0 +1,12 @@
+rule,packing_and_marking,loading_at_seller,export_clearance,transport_to_departure_terminal,departure_terminal_handling,loading_on_main_transport,main_transport,cargo_insurance,arrival_unloading_and_terminal_handling,import_clearance,import_duties_and_taxes,transport_to_destination,unloading_at_destination,risk_passes_after
+EXW,seller,buyer,buyer,buyer,buyer,buyer,buyer,no obligation,buyer,buyer,buyer,buyer,buyer,packing_and_marking
+FCA,seller,seller,seller,seller,buyer,buyer,buyer,no obligation,buyer,buyer,buyer,buyer,buyer,transport_to_departure_terminal
+CPT,seller,seller,seller,seller,seller,seller,seller,no obligation,seller,buyer,buyer,seller,buyer unless in the seller's carriage contract,transport_to_departure_terminal
+CIP,seller,seller,seller,seller,seller,seller,seller,seller,seller,buyer,buyer,seller,buyer unless in the seller's carriage contract,transport_to_departure_terminal
+DAP,seller,seller,seller,seller,seller,seller,seller,no obligation,seller,buyer,buyer,seller,buyer unless in the seller's carriage contract,transport_to_destination
+DPU,seller,seller,seller,seller,seller,seller,seller,no obligation,seller,buyer,buyer,seller,seller,unloading_at_destination
+DDP,seller,seller,seller,seller,seller,seller,seller,no obligation,seller,seller,seller,seller,buyer unless in the seller's carriage contract,transport_to_destination
+FAS,seller,seller,seller,seller,seller,buyer,buyer,no obligation,buyer,buyer,buyer,buyer,buyer,departure_terminal_handling
+FOB,seller,seller,seller,seller,seller,seller,buyer,no obligation,buyer,buyer,buyer,buyer,buyer,loading_on_main_transport
+CFR,seller,seller,seller,seller,seller,seller,seller,no obligation,buyer unless in the seller's carriage contract,buyer,buyer,buyer,buyer,loading_on_main_transport
+CIF,seller,seller,seller,seller,seller,seller,seller,seller,buyer unless in the seller's carriage contract,buyer,buyer,buyer,buyer,loading_on_main_transport

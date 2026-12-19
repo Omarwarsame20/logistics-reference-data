@@ -1,0 +1,295 @@
+{
+  "dataset": "Incoterms® 2020: who pays each step",
+  "version": "1.0.0",
+  "retrieved": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "credit": "Logistics reference data by Qorenthera (https://qorenthera.com), CC BY 4.0",
+  "disclaimer": "Short summaries in our own words, not the text of the Incoterms® 2020 rules. The official rules are published by ICC.",
+  "icc_notice": "The Incoterms® Rules are protected by copyright owned by ICC. Further information on the Incoterm® Rules may be obtained from the ICC website https://iccwbo.org/business-solutions/incoterms-rules/. Incoterms® and the Incoterms® 2020 logo are trademarks of ICC. Use of these trademarks does not imply association with, approval of or sponsorship by ICC unless specifically stated above.",
+  "notes": [
+    "Each rule is shown with its usual named place: FCA at the departure terminal, CPT, CIP and the D rules at the final destination, CFR and CIF at the port of arrival. A different named place moves the split.",
+    "\"buyer unless in the seller's carriage contract\": the rules let the parties settle unloading and terminal charges through the seller's contract of carriage."
+  ],
+  "steps": [
+    {
+      "id": "packing_and_marking",
+      "label": "Packing and marking for transport"
+    },
+    {
+      "id": "loading_at_seller",
+      "label": "Loading at the seller's premises"
+    },
+    {
+      "id": "export_clearance",
+      "label": "Export clearance"
+    },
+    {
+      "id": "transport_to_departure_terminal",
+      "label": "Transport to the port, airport or terminal"
+    },
+    {
+      "id": "departure_terminal_handling",
+      "label": "Terminal handling at departure"
+    },
+    {
+      "id": "loading_on_main_transport",
+      "label": "Loading on the main vessel, aircraft or truck"
+    },
+    {
+      "id": "main_transport",
+      "label": "Main transport"
+    },
+    {
+      "id": "cargo_insurance",
+      "label": "Cargo insurance"
+    },
+    {
+      "id": "arrival_unloading_and_terminal_handling",
+      "label": "Unloading and terminal handling at arrival"
+    },
+    {
+      "id": "import_clearance",
+      "label": "Import clearance"
+    },
+    {
+      "id": "import_duties_and_taxes",
+      "label": "Import duties and taxes (such as VAT)"
+    },
+    {
+      "id": "transport_to_destination",
+      "label": "Transport from the arrival port or airport to the destination"
+    },
+    {
+      "id": "unloading_at_destination",
+      "label": "Unloading at the destination"
+    }
+  ],
+  "fields": {
+    "rule": "Three-letter code",
+    "packing_and_marking": "Packing and marking for transport",
+    "loading_at_seller": "Loading at the seller's premises",
+    "export_clearance": "Export clearance",
+    "transport_to_departure_terminal": "Transport to the port, airport or terminal",
+    "departure_terminal_handling": "Terminal handling at departure",
+    "loading_on_main_transport": "Loading on the main vessel, aircraft or truck",
+    "main_transport": "Main transport",
+    "cargo_insurance": "Cargo insurance",
+    "arrival_unloading_and_terminal_handling": "Unloading and terminal handling at arrival",
+    "import_clearance": "Import clearance",
+    "import_duties_and_taxes": "Import duties and taxes (such as VAT)",
+    "transport_to_destination": "Transport from the arrival port or airport to the destination",
+    "unloading_at_destination": "Unloading at the destination",
+    "risk_passes_after": "The risk passes to the buyer once this step is done"
+  },
+  "records": [
+    {
+      "rule": "EXW",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "buyer",
+        "export_clearance": "buyer",
+        "transport_to_departure_terminal": "buyer",
+        "departure_terminal_handling": "buyer",
+        "loading_on_main_transport": "buyer",
+        "main_transport": "buyer",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "buyer",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "buyer",
+        "unloading_at_destination": "buyer"
+      },
+      "risk_passes_after": "packing_and_marking"
+    },
+    {
+      "rule": "FCA",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "buyer",
+        "loading_on_main_transport": "buyer",
+        "main_transport": "buyer",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "buyer",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "buyer",
+        "unloading_at_destination": "buyer"
+      },
+      "risk_passes_after": "transport_to_departure_terminal"
+    },
+    {
+      "rule": "CPT",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "seller",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "seller",
+        "unloading_at_destination": "buyer unless in the seller's carriage contract"
+      },
+      "risk_passes_after": "transport_to_departure_terminal"
+    },
+    {
+      "rule": "CIP",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "seller",
+        "arrival_unloading_and_terminal_handling": "seller",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "seller",
+        "unloading_at_destination": "buyer unless in the seller's carriage contract"
+      },
+      "risk_passes_after": "transport_to_departure_terminal"
+    },
+    {
+      "rule": "DAP",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "seller",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "seller",
+        "unloading_at_destination": "buyer unless in the seller's carriage contract"
+      },
+      "risk_passes_after": "transport_to_destination"
+    },
+    {
+      "rule": "DPU",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "seller",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "seller",
+        "unloading_at_destination": "seller"
+      },
+      "risk_passes_after": "unloading_at_destination"
+    },
+    {
+      "rule": "DDP",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "seller",
+        "import_clearance": "seller",
+        "import_duties_and_taxes": "seller",
+        "transport_to_destination": "seller",
+        "unloading_at_destination": "buyer unless in the seller's carriage contract"
+      },
+      "risk_passes_after": "transport_to_destination"
+    },
+    {
+      "rule": "FAS",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "buyer",
+        "main_transport": "buyer",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "buyer",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "buyer",
+        "unloading_at_destination": "buyer"
+      },
+      "risk_passes_after": "departure_terminal_handling"
+    },
+    {
+      "rule": "FOB",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "buyer",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "buyer",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "buyer",
+        "unloading_at_destination": "buyer"
+      },
+      "risk_passes_after": "loading_on_main_transport"
+    },
+    {
+      "rule": "CFR",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "no obligation",
+        "arrival_unloading_and_terminal_handling": "buyer unless in the seller's carriage contract",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "buyer",
+        "unloading_at_destination": "buyer"
+      },
+      "risk_passes_after": "loading_on_main_transport"
+    },
+    {
+      "rule": "CIF",
+      "steps": {
+        "packing_and_marking": "seller",
+        "loading_at_seller": "seller",
+        "export_clearance": "seller",
+        "transport_to_departure_terminal": "seller",
+        "departure_terminal_handling": "seller",
+        "loading_on_main_transport": "seller",
+        "main_transport": "seller",
+        "cargo_insurance": "seller",
+        "arrival_unloading_and_terminal_handling": "buyer unless in the seller's carriage contract",
+        "import_clearance": "buyer",
+        "import_duties_and_taxes": "buyer",
+        "transport_to_destination": "buyer",
+        "unloading_at_destination": "buyer"
+      },
+      "risk_passes_after": "loading_on_main_transport"
+    }
+  ]
+}

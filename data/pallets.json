@@ -1,0 +1,124 @@
+{
+  "dataset": "Pallets",
+  "version": "1.0.0",
+  "retrieved": "2026-12-19",
+  "license": "CC-BY-4.0",
+  "credit": "Logistics reference data by Qorenthera (https://qorenthera.com), CC BY 4.0",
+  "units": {
+    "length": "mm",
+    "weight": "kg"
+  },
+  "sources": [
+    {
+      "name": "EPAL: EPAL 1 Euro pallet",
+      "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet",
+      "read": "2026-12-19"
+    },
+    {
+      "name": "EPAL: EPAL 2 pallet",
+      "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-2-pallet",
+      "read": "2026-12-19"
+    },
+    {
+      "name": "EPAL: EPAL 3 pallet",
+      "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet",
+      "read": "2026-12-19"
+    },
+    {
+      "name": "EPAL: EPAL 6 half pallet",
+      "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-6-half-pallet",
+      "read": "2026-12-19"
+    },
+    {
+      "name": "EPAL: EPAL 7 half pallet",
+      "url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-7-half-pallet",
+      "read": "2026-12-19"
+    }
+  ],
+  "fields": {
+    "id": "Short identifier",
+    "name": "Plain name",
+    "long_side_mm": "Long side of the footprint",
+    "short_side_mm": "Short side of the footprint",
+    "height_mm": "Height (empty when there is no single figure)",
+    "weight_kg_approx": "Approximate empty weight",
+    "safe_working_load_kg": "Most load the pallet may carry in use, as published",
+    "stacked_bottom_max_load_kg": "When laden pallets are stacked on a solid, even surface: the most load the bottom pallet may carry",
+    "note": "EPAL's own order of length and width, and conditions",
+    "source_url": "Where the figures come from"
+  },
+  "records": [
+    {
+      "id": "epal-1",
+      "name": "EPAL 1 Euro pallet",
+      "long_side_mm": 1200,
+      "short_side_mm": 800,
+      "height_mm": 144,
+      "weight_kg_approx": 25,
+      "safe_working_load_kg": 1500,
+      "stacked_bottom_max_load_kg": 5500,
+      "note": "EPAL lists length 800 mm and width 1,200 mm.",
+      "source_url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet"
+    },
+    {
+      "id": "epal-2",
+      "name": "EPAL 2 pallet",
+      "long_side_mm": 1200,
+      "short_side_mm": 1000,
+      "height_mm": 162,
+      "weight_kg_approx": 35,
+      "safe_working_load_kg": 1250,
+      "stacked_bottom_max_load_kg": 4250,
+      "note": "EPAL lists length 1,200 mm and width 1,000 mm.",
+      "source_url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-2-pallet"
+    },
+    {
+      "id": "epal-3",
+      "name": "EPAL 3 pallet",
+      "long_side_mm": 1200,
+      "short_side_mm": 1000,
+      "height_mm": 144,
+      "weight_kg_approx": 30,
+      "safe_working_load_kg": 1500,
+      "stacked_bottom_max_load_kg": 4500,
+      "note": "EPAL lists length 1,000 mm and width 1,200 mm.",
+      "source_url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet"
+    },
+    {
+      "id": "epal-6",
+      "name": "EPAL 6 half pallet",
+      "long_side_mm": 800,
+      "short_side_mm": 600,
+      "height_mm": 144,
+      "weight_kg_approx": 9.5,
+      "safe_working_load_kg": 750,
+      "stacked_bottom_max_load_kg": 1500,
+      "note": "EPAL lists length 800 mm and width 600 mm.",
+      "source_url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-6-half-pallet"
+    },
+    {
+      "id": "epal-7",
+      "name": "EPAL 7 half pallet",
+      "long_side_mm": 800,
+      "short_side_mm": 600,
+      "height_mm": 163,
+      "weight_kg_approx": 9.5,
+      "safe_working_load_kg": 500,
+      "stacked_bottom_max_load_kg": 1500,
+      "note": "EPAL lists length 800 mm and width 600 mm. The safe working load applies in shelving racks or when moved by forklift truck.",
+      "source_url": "https://www.epal-pallets.org/eu-en/load-carriers/epal-7-half-pallet"
+    },
+    {
+      "id": "na-48x40",
+      "name": "48 x 40 in pallet (North America)",
+      "long_side_mm": 1219,
+      "short_side_mm": 1016,
+      "height_mm": null,
+      "weight_kg_approx": null,
+      "safe_working_load_kg": null,
+      "stacked_bottom_max_load_kg": null,
+      "note": "Nominal footprint only: 48 x 40 in = 1,219 x 1,016 mm. Height, weight and load limits depend on the build, so none are given.",
+      "source_url": ""
+    }
+  ]
+}

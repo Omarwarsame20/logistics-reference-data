@@ -1,0 +1,7 @@
+id,name,long_side_mm,short_side_mm,height_mm,weight_kg_approx,safe_working_load_kg,stacked_bottom_max_load_kg,note,source_url
+epal-1,EPAL 1 Euro pallet,1200,800,144,25,1500,5500,"EPAL lists length 800 mm and width 1,200 mm.",https://www.epal-pallets.org/eu-en/load-carriers/epal-euro-pallet
+epal-2,EPAL 2 pallet,1200,1000,162,35,1250,4250,"EPAL lists length 1,200 mm and width 1,000 mm.",https://www.epal-pallets.org/eu-en/load-carriers/epal-2-pallet
+epal-3,EPAL 3 pallet,1200,1000,144,30,1500,4500,"EPAL lists length 1,000 mm and width 1,200 mm.",https://www.epal-pallets.org/eu-en/load-carriers/epal-3-pallet
+epal-6,EPAL 6 half pallet,800,600,144,9.5,750,1500,EPAL lists length 800 mm and width 600 mm.,https://www.epal-pallets.org/eu-en/load-carriers/epal-6-half-pallet
+epal-7,EPAL 7 half pallet,800,600,163,9.5,500,1500,EPAL lists length 800 mm and width 600 mm. The safe working load applies in shelving racks or when moved by forklift truck.,https://www.epal-pallets.org/eu-en/load-carriers/epal-7-half-pallet
+na-48x40,48 x 40 in pallet (North America),1219,1016,,,,,"Nominal footprint only: 48 x 40 in = 1,219 x 1,016 mm. Height, weight and load limits depend on the build, so none are given.",

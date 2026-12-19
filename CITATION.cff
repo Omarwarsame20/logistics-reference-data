@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it as below."
+title: "Logistics reference data"
+type: dataset
+authors:
+  - name: "Qorenthera"
+    website: "https://qorenthera.com"
+version: "1.0.0"
+date-released: 2026-12-19
+license: CC-BY-4.0
+url: "https://qorenthera.com"
+abstract: "Sourced reference data for shipping and trade: shipping container sizes and weights, pallet sizes, chargeable weight factors and the Incoterms® 2020 rules at a glance, with CSV templates for invoice and packing list lines, product lists and carton lists."
+keywords:
+  - logistics
+  - shipping containers
+  - pallets
+  - chargeable weight
+  - Incoterms® 2020
+  - freight
+  - international trade
+  - CSV
